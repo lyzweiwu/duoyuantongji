@@ -1,0 +1,11 @@
+{
+  "joint": "p_{ij}=\\frac{n_{ij}}{160}",
+  "row": "r_i=\\sum_j p_{ij}",
+  "col": "c_j=\\sum_i p_{ij}",
+  "residual": "s_{ij}=\\frac{p_{ij}-r_ic_j}{\\sqrt{r_ic_j}}",
+  "svd": "S=U\\Sigma V^T",
+  "inertia": "\\lambda_k=\\sigma_k^2",
+  "rate": "\\eta_k=\\frac{\\lambda_k}{\\lambda_1+\\lambda_2+\\lambda_3}",
+  "row_coord": "F_{ik}=\\frac{u_{ik}\\sigma_k}{\\sqrt{r_i}}",
+  "col_coord": "G_{jk}=\\frac{v_{jk}\\sigma_k}{\\sqrt{c_j}}"
+}
